@@ -1,8 +1,24 @@
-
 {
   "schemaVersion": 1,
   "databaseVersion": "1.0.0",
   "lastUpdated": "2026-12-11",
-  "countries": [],
-  "carriers": []
+  "countries": [
+    {
+      "iso": "AF",
+      "name": "Afghanistan",
+      "mcc": "412"
+    }
+  ],
+  "carriers": [
+    {
+      "id": "af-awcc-41201",
+      "countryIso": "AF",
+      "countryName": "Afghanistan",
+      "operatorCode": "41201",
+      "mcc": "412",
+      "mnc": "01",
+      "name": "AWCC",
+      "status": "device_confirmed"
+    }
+  ]
 }
