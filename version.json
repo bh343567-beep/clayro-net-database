@@ -1,0 +1,16 @@
+
+{
+  "databaseName": "CLAYRO NET Global Database",
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "lastUpdated": "2026-12-11",
+  "minimumAppVersion": "1.0.0",
+  "files": {
+    "carriers": "carriers.json",
+    "apnProfiles": "apn_profiles.json"
+  },
+  "updatePolicy": {
+    "checkForUpdates": true,
+    "offlineCache": true
+  }
+}
