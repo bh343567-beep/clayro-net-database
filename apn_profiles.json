@@ -15,12 +15,4 @@
       "mcc": "412",
       "mnc": "01",
       "authenticationType": "",
-      "apnType": "default,ia,supl",
-      "apnProtocol": "IPV4V6",
-      "roamingProtocol": "IP",
-      "status": "unverified",
-      "source": "Third-party reports; not officially confirmed by AWCC",
-      "lastVerified": null
-    }
-  ]
-}
+      "apnType": "defaul
