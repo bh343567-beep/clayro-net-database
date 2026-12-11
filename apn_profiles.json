@@ -1,0 +1,26 @@
+
+{
+  "schemaVersion": 1,
+  "databaseVersion": "1.0.0",
+  "lastUpdated": "2026-12-11",
+  "profiles": [
+    {
+      "id": "af-awcc-41201",
+      "countryIso": "AF",
+      "countryName": "Afghanistan",
+      "operatorCode": "41201",
+      "operatorName": "AWCC",
+      "name": "AWCC",
+      "apn": "default",
+      "mcc": "412",
+      "mnc": "01",
+      "authenticationType": "",
+      "apnType": "default,ia,supl",
+      "apnProtocol": "IPV4V6",
+      "roamingProtocol": "IP",
+      "status": "unverified",
+      "source": "Third-party reports; not officially confirmed by AWCC",
+      "lastVerified": null
+    }
+  ]
+}
