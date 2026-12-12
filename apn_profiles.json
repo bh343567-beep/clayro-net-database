@@ -2,7 +2,7 @@
 {
   "schemaVersion": 1,
   "databaseVersion": "1.0.0",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "profiles": [
     {
       "id": "af-awcc-41201",
@@ -15,4 +15,11 @@
       "mcc": "412",
       "mnc": "01",
       "authenticationType": "",
-      "apnType": "defaul
+      "apnType": "default",
+      "apnProtocol": "IPV4V6",
+      "roamingProtocol": "IPV4",
+      "verificationLevel": "unverified",
+      "source": "CLAYRO NET database"
+    }
+  ]
+}
